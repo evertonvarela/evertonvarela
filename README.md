@@ -1,19 +1,16 @@
 # Everton Varela
 
-Senior Product Marketing Manager focused on GTM strategy for complex and early-stage digital products.
+Hi, I'm Everton. I've spent the last 10 years working in product and marketing in the tech industry, at WhatsApp (Meta), Ring (Amazon), PicPay, Itaú and Tapps Games.
 
-I build AI-enabled GTM systems that turn product context, market evidence, and founder hypotheses into clear decisions: where to start, who to serve first, what to say, which route to test, and what to stop.
+I don't write code (better to say it before you open any file here). But I'm very curious about AI, and I learn by doing, so I started building.
 
-## Current focus
+A few years ago, I would have needed a developer just to get a first version out. Now I can take a problem I know from work, build something, test it, and see where it breaks. That's what got me hooked.
 
-- Product marketing and GTM strategy for first launch and new product introduction
-- Market intelligence with evidence, sources, and explicit gaps
-- AI workflows for research, decision records, and activation planning
-- GTM systems for teams building from zero
-- Budget-constrained GTM planning with prioritized backlog
+Here you'll find what I'm building, what I tested, and what went wrong along the way. There's usually something in that last one.
 
 ## Selected work
 
-- [GTM Market Intelligence Skill](https://github.com/evertonvarela/gtm-market-intelligence-skill): keeps opinions from being treated as facts in early GTM decisions. Includes a worked example and four test notes.
+- [GTM Market Intelligence Skill](https://github.com/evertonvarela/gtm-market-intelligence-skill): researches a market before a launch and keeps opinions separate from facts. Tested on 4 companies. One test recorded a discounted price as the regular one, and the notes show how it was fixed.
 
-São Paulo, Brazil.
+São Paulo, Brazil | [LinkedIn](https://www.linkedin.com/in/everton-varela/)
+
