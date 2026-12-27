@@ -15,6 +15,5 @@ I build AI-enabled GTM systems that turn product context, market evidence, and f
 ## Selected work
 
 - GTM Market Intelligence Skill: a structured workflow for market context, competitive landscape, customer evidence, and decision-ready reporting.
-- GTM Decision Template: a practical template for ideal GTM plans, budget-constrained scope, alternatives considered, and backlog.
 
 São Paulo, Brazil.
