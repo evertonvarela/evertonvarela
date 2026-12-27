@@ -14,6 +14,6 @@ I build AI-enabled GTM systems that turn product context, market evidence, and f
 
 ## Selected work
 
-- GTM Market Intelligence Skill: a structured workflow for market context, competitive landscape, customer evidence, and decision-ready reporting.
+- [GTM Market Intelligence Skill](https://github.com/evertonvarela/gtm-market-intelligence-skill): keeps opinions from being treated as facts in early GTM decisions. Includes a worked example and four test notes.
 
 São Paulo, Brazil.
